@@ -2,7 +2,7 @@
 
 ## Installation
 
-A complete installation guide is provided [here](wiki/InstallationGuide.md).
+A complete installation guide is provided [here](InstallationGuide.md).
 
 ## Encoders
 
