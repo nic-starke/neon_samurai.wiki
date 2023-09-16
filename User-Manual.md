@@ -2,7 +2,7 @@
 
 ## Installation
 
-A complete installation guide is provided [here](InstallationGuide).
+A complete installation guide is provided [here](Installation sssssssssssssssssssssssGuide).
 
 ## Encoders
 
