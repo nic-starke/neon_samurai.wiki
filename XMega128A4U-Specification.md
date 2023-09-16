@@ -1,10 +1,9 @@
 # Xmega Specs
 
-    XMEGA128A4U
-
-    128K flash + 8K Bootloader
-    2K EEPROM
-    8K SRAM
+XMEGA128A4U
+128K flash + 8K Bootloader
+2K EEPROM
+8K SRAM
 
 Atmel-8387H-AVR-ATxmega16A4U-34A4U-64A4U-128A4U-Datasheet_09/2014
 Features
