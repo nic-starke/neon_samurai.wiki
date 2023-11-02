@@ -1,1 +1,1 @@
-Welcome to the muffintwister wiki!
+Welcome to the NEON_SAMURAI wiki!
