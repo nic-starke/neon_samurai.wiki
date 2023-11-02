@@ -1,5 +1,3 @@
-# Xmega Specs
-
 - XMEGA128A4U
 - 128K flash + 8K Bootloader
 - 2K EEPROM
